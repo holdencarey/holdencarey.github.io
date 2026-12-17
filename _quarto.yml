@@ -21,13 +21,5 @@ format:
     toc: false
     smooth-scroll: true
     lang: en
-
-format:
-  html:
-    theme:
-      light: [cosmo, custom.scss]
-    toc: false
-    smooth-scroll: true
-    lang: en
     include-in-header:
       text: '<meta name="google-site-verification" content="s7w4MfeE0Gw10GlN2LpPEhrancnm3le8iaKaopPQzEQ" />'
