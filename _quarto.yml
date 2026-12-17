@@ -1,0 +1,23 @@
+project:
+  type: website
+  resources:
+    - files/          # makes sure cv.pdf is published
+
+website:
+  title: "Holden Carey"
+  # After publishing, set this to your live address,
+  # e.g. https://yourusername.github.io or https://yourname.com
+  site-url: "https://holdencarey.github.io"
+  description: "Holden Carey PhD student in Anthropology at the University of Texas at Austin"
+  favicon: images/favicon.png
+  open-graph: true          # nice preview card when the link is shared
+  page-footer:
+    center: "© 2026 Holden Carey"
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]   # try: flatly, litera, journal, lux
+    toc: false
+    smooth-scroll: true
+    lang: en

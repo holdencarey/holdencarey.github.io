@@ -1,0 +1,79 @@
+/*-- scss:defaults --*/
+// Fern green background, white text (contrast 5.07:1, passes WCAG AA).
+$fern: #4f7942;
+
+$body-bg: $fern;
+$body-color: #ffffff;
+$headings-color: #ffffff;
+$link-color: #ffffff;
+$primary: #ffffff;
+$footer-bg: $fern;
+$footer-fg: #ffffff;
+$font-size-root: 18px;
+
+// One font family everywhere (system fonts: fast, no downloads).
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-base: $font-family-sans-serif;
+$headings-font-family: $font-family-sans-serif;
+
+/*-- scss:rules --*/
+// Links: white + underlined so they're distinguishable from body text.
+a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+// Subtitle: Quarto dims it by default, which would fail contrast on green.
+.quarto-title .subtitle,
+.about-entity .subtitle,
+p.subtitle {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+// Link buttons (Email / CV / ORCID): white outline, fill white on hover.
+.about-entity .about-links .about-link {
+  border-radius: 999px;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  text-decoration: none;
+}
+.about-entity .about-links .about-link:hover {
+  background-color: #ffffff;
+  color: $fern !important;
+}
+
+// Section headings with a subtle divider.
+h2 {
+  margin-top: 2rem;
+  font-size: 1.35rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  padding-bottom: 0.3rem;
+}
+
+// Vertical divider in the trestles layout.
+.about-entity {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+// Figure captions (if you add photos): keep them white, not grey.
+.figure-caption,
+figcaption {
+  color: #ffffff !important;
+}
+
+// ---- University name chips (white background so school colors are readable) ----
+.uni {
+  background: #ffffff;
+  font-weight: 700;
+  padding: 0.05em 0.45em;
+  border-radius: 0.3em;
+  white-space: nowrap;
+}
+.uni-orange { color: #bf5700; }   // burnt orange
+.uni-maroon { color: #500000; }   // maroon
+
+html { zoom: 1.1; }

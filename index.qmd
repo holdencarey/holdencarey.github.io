@@ -1,0 +1,70 @@
+---
+title: "Holden Carey"
+subtitle: "PhD Student · Anthropology · The University of Texas at Austin"
+image: images/pfp.jpg
+image-alt: "ALT TEXT — short description of your photo"
+about:
+  template: trestles      # other options: jolla, solana, marquee, broadside
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:hc34867@eid.utexas.edu"
+    - icon: file-earmark-person
+      text: CV
+      href: files/cv.pdf
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0008-5841-750X"
+    # Uncomment once you have a profile:
+    - icon: mortarboard
+      text: Google Scholar
+      href: "https://scholar.google.com/citations?user=zCFusHEAAAAJ&hl=en&oi=sra"
+    - icon: github
+      text: GitHub
+      href: "https://github.com/holdencarey"
+---
+
+## About
+
+My name is Holden Carey and I am PhD student in Biological Anthropology at UT Austin interested in primate ecology. My research focuses on wild Platyrrhines, community and parasite ecology, and conservation. Beyond my academic research interests, I am a lover of all living things and generally interested in biodiversity and natural history. I am always open to talk about my research, primates, ecology, being a Texan etc, so please contact me!
+
+I work with [**Dr. Anthony Di Fiore**](https://liberalarts.utexas.edu/anthropology/faculty/ad26693#biography) in the Primate Molecular Ecology and Evolution Lab.
+
+**Contact:** [hc34867[at]eid.utexas[dot]edu]{.uni .uni-orange}
+
+## Research Interests
+
+- Tropical ecology
+- Anthropogenic disturbance
+- Parasite ecology
+- Human-wildlife relationships
+- Conservation
+
+## Fieldwork
+
+I am most interested in tropical ecosystems, specifically in South America. I have conducted research in Guyana and Brazil, with plans to start work in Ecuador.
+
+## Education
+
+**Ph.D. Anthropology (in progress)** · [University of Texas at Austin]{.uni .uni-orange} · 2026–present
+
+**B.S. Ecology and Conservation Biology** · [Texas A&M University]{.uni .uni-maroon} · 2022-2026
+
+## Gallery
+
+::: {layout-ncol=2}
+![My favorite picture ever! Pinktoe tarantula (*Avicularia avicularia*) on my face in Brazil](images/tarantula.jpg)
+
+![Me at Encontro das Aguas (Meeting of Waters) in Brazil](images/meetingofwater.jpg)
+
+![Me presenting a portion of my undegraduate thesis: *Environmental DNA as a Tool for Mammalian Biodiversity Assessment in Tropical Forests*](images/eis.jpg)
+
+![Camera trap image of an owl monkey (*Aotus vociferans*) I collected when conducting pilot research on the effects of anthropogenic noise on a nocturnal primate](images/owlmonkey.jpg)
+
+![Me pictured pointing at a golden-faced saki (*Pithecia chrysocephala*)](images/holdensaki.jpg)
+
+![Aforementioned golden-faced saki (*Pithecia chrysocephala*)](images/saki.jpg)
+:::
+
