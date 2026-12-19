@@ -13,7 +13,7 @@ about:
       href: "mailto:hc34867@eid.utexas.edu"
     - icon: file-earmark-person
       text: CV
-      href: files/cv.pdf
+      href: files/HoldenCareyCVpdf.pdf
     - icon: person-badge
       text: ORCID
       href: "https://orcid.org/0009-0008-5841-750X"
@@ -28,7 +28,7 @@ about:
 
 ## About
 
-My name is Holden Carey and I am PhD student in Biological Anthropology at UT Austin interested in primate ecology. My research focuses on wild Platyrrhines, community and parasite ecology, and conservation. I am always open to talk about my research, primates, ecology, being a Texan, etc, so please contact me!
+My name is Holden Carey and I am PhD student in Biological Anthropology at UT Austin interested in primate ecology. My research focuses on wild Platyrrhines, community and parasite ecology, and conservation. I am always open to talk about my research, primates, ecology, etc, so please contact me!
 
 I work with [**Dr. Anthony Di Fiore**](https://liberalarts.utexas.edu/anthropology/faculty/ad26693#biography) in the Primate Molecular Ecology and Evolution Lab.
 
@@ -59,7 +59,7 @@ I am most interested in tropical ecosystems, specifically in South America. I ha
 
 ![Me at Encontro das Aguas (Meeting of Waters) in Brazil](images/meetingofwater.jpg)
 
-![Me presenting a portion of my undergraduate thesis: [*Environmental DNA as a Tool for Mammalian Biodiversity Assessment in Tropical Forests*](https://oaktrust.library.tamu.edu/server/api/core/bitstreams/dbfms/dbfb3c8f-4f52-4f01-92a2-cf237c9a7f9d/content)](images/eis.jpg)
+![Me presenting a portion of my undergraduate thesis: [*Environmental DNA as a Tool for Mammalian Biodiversity Assessment in Tropical Forests*](files/CAREY-PRIMARY-2026.pdf)](images/eis.jpg)
 
 ![Camera trap image of an owl monkey (*Aotus vociferans*) I collected when conducting pilot research on the effects of anthropogenic noise on a nocturnal primate](images/owlmonkey.jpg)
 
